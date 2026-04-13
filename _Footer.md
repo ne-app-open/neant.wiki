@@ -1,7 +1,13 @@
 ## Note for Contributors:
 
+## Test your code!
+
 If it can't run on your machine, you can't PR it.
 Please actually test your code before submitting!
+
+## On inactive PRs:
+
+They will be closed after a week. Inactive PRs stalls everything.
 
 Cheers.
 Amlal
