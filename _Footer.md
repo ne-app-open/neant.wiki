@@ -1,3 +1,7 @@
+# Using "AI" on NeSystem:
+
+Please read this: https://docs.kernel.org/process/coding-assistants.html
+
 ## Note for Contributors:
 
 ## Test your code!
