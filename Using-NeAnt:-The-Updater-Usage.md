@@ -1,6 +1,6 @@
 ##
 
-The following syntax are how you use the `updater` tool for NeSystem.
+The following syntax are how you use the `updater` tool for NeAnt.
 
 ## Calling Updater (no Auto-commit):
 
