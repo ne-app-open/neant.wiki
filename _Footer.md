@@ -1,4 +1,4 @@
-# Using "AI" on NeSystem:
+# Using "AI" on NeAnt:
 
 Please read this: https://docs.kernel.org/process/coding-assistants.html
 
