@@ -1,4 +1,4 @@
-# Booting NeSystem.
+# Booting NeAnt.
 
 Depending on the configuration you'll do the following:
 
@@ -8,7 +8,7 @@ Run `updater.sh` before running those commands! You will save yourself issues an
 
 ## On QEMU (KVM or not)
 
-You will have to use a run script `run-<config>-<arch>.sh` to build and boot NeSystem.
+You will have to use a run script `run-<config>-<arch>.sh` to build and boot NeAnt.
 
 ## On a USB key:
 
