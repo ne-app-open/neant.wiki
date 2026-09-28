@@ -1,4 +1,4 @@
-Welcome to the ne-system wiki!
+Welcome to the ne-ant wiki!
 
 ## Related pages:
 
